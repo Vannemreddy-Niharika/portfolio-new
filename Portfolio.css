@@ -1,0 +1,42 @@
+h1{
+    color:deeppink;font-style: italic;
+}
+body{
+    background-image:url(website.jpg);background-position: center;background-size: cover;
+}
+.n2 a{
+    color:chocolate;
+}
+h1{
+    font-size: 56px;
+}
+.n1 h1{
+    text-align:center ;
+}
+p{
+    font-size: 26px;
+}
+nav {
+    font-size: 36px;
+}
+ul li{
+    font-size: 30px;
+}
+ol li{
+    font-size: 30px;
+}
+a{
+    font-size: 38px;
+}
+article a{
+    color:chocolate
+}
+button{
+    background-color:darkgreen
+}
+button{
+    font-size: 26px;
+}
+form{
+    font-size: 26px;
+}
